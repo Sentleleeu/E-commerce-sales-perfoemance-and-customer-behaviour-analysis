@@ -10,14 +10,13 @@ This project analyzes orders, sales, refunds, and website activity for four prod
 - Present key metrics in an interactive dashboard
 
 ## Tools
-- PostgreSQL: [SQL platform]
+- PostgreSQL: SQL platform
 - Microsoft Excel: preparation of data
 - Power BI: dashboard and visual analysis
 
 ## Repository contents
 - `sql/` — SQL queries for data checks and analysis
-- `powerbi/` — Power BI report file
-- `png` — dashboard preview images
+- `png` — dashboard preview image
 - `docs/` — analytical report and log(data cleaning changes)
   
 
@@ -29,9 +28,8 @@ This project analyzes orders, sales, refunds, and website activity for four prod
 -   Most website sessions were done in the gsearch referer with the total orders totalling 21k and generating $1.28m in revenue
 -The website sessions totalled 473k and 69.2% of them were taken using a desktop device
 
-## Dashboard
-Open `maven_fuzzy_factory.pbix` in Power BI Desktop.  
-![Dashboard preview](e-commerce.png)
+## Dashboard  
+[Dashboard preview](e-commerce.png)
 
 ## Data notes
 The analysis covers 2012 to 2015.  
