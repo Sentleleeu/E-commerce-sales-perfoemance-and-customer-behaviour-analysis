@@ -43,7 +43,7 @@ Datasets were provided through links in the requirements document
 
 ## How to use
 1. Open the SQL files in `sql/` to review the analysis.
-2. Open the `maven_fuzzy_factory.pbix` file in Power BI Desktop to explore the dashboard.
+2. Open the `e-commerce.png` screenshot to view the dashboard(could not upload the powerbi file it is big).
 3. Use the report filters to compare years and products.
 
 ## Author
