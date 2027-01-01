@@ -25,8 +25,8 @@ This project analyzes orders, sales, refunds, and website activity for four prod
 - Revenue peaked in November 2014 then started declining afterwards
 - Throughout the years, revenue peaked in November and December except for the year 2015, it peaked in January 
 - The conversion rate is 6.8%  which is impressive
--   Most website sessions were done in the gsearch referer with the total orders totalling 21k and generating $1.28m in revenue
--The website sessions totalled 473k and 69.2% of them were taken using a desktop device
+- Most website sessions were done in the gsearch referer with the total orders totalling 21k and generating $1.28m in revenue
+- The website sessions totalled 473k and 69.2% of them were taken using a desktop device
 
 ## Dashboard  
 [Dashboard preview](e-commerce.png)
